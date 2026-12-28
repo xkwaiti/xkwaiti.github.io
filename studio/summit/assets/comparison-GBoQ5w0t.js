@@ -1,0 +1,1 @@
+function e(e,t,n){if(e.dataset.comparison=`split`,e.disabled=t.length!==2,!e.disabled)return;let r=t[0].role===`accepted`?n?`No candidate`:`لا يوجد مرشّح`:n?`No baseline`:`لا يوجد معتمد`,i=document.createElement(`small`);i.textContent=r,e.title=r,e.replaceChildren(n?`Compare`:`مقارنة`,i)}export{e as t};

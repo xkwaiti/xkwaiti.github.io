@@ -8,6 +8,8 @@ EXO-01 WARRIOR | Surface derivatives of Metal034, Metal064, Metal046A, Metal050A
 
 WARRIOR motion | Adobe Mixamo Male Brutal Walk, Rifle Run (Down and Aimed), Running Dive Roll and Rifle Turns retargeted for EXORIS, embedded in the game only. No standalone animation redistribution. Quaternius Universal Animation Library and KayKit animation data (CC0), adapted for WARRIOR.
 
+Freedom Valley | ambientCG Ground037, Ground083, Asphalt012, Wood049, Concrete015, Metal064, MetalPlates006, Rock063. Rock 044 and Metal Base Scratched 001 by 3D Textures. Poly Haven grass_medium_01, flower_stinkkruid, flower_heliophila, shrub_01, moon_rock_02. Environment maps and mesh derivatives CC0 sources.
+
 three 0.188.0
 The MIT License
 
