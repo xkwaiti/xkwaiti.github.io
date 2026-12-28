@@ -4,6 +4,8 @@ Sequences 02_01, 02_03, 09_05, 09_12, 16_03 and 16_06. Adapted and retargeted fo
 
 EXORIS | HM08, Eyelashes01 and brown eyes by MakeHuman contributors (Data Collection AB, Joel Palmius, Jonas Hauquier), Human Skin 001 by ErenKatsukagi (3dtextures.me), Fabric040 and Leather003 by ambientCG, Kloofendal by Poly Haven. Source assets CC0. Character art and derivative game content remain proprietary.
 
+EXO-01 WARRIOR | Surface derivatives of Metal034, Metal064, Metal046A, Metal050A, Rubber004 and Ground037 from ambientCG, Metal Base Scratched 001 from 3DTextures.me and Metal0082 from TextureCan (CC0). Kenney Particle Pack CC0. EXORA flow adapted from the Three.js lava example under the Three.js MIT license below. Suit and production design by EXORIS.
+
 three 0.188.0
 The MIT License
 
