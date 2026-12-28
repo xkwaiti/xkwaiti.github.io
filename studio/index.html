@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex">
   <title>EXORIS · الاستوديو</title>
-  <link rel="icon" href="./assets/mark-CKkk7b1b.svg">
-  <script type="module" crossorigin src="./assets/index-D8oXOyLJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BduckEL0.css">
+  <link rel="icon" href="/studio/live/assets/mark-CKkk7b1b.svg">
+  <script type="module" crossorigin src="/studio/live/assets/index-BMVYsmyk.js"></script>
+  <link rel="modulepreload" crossorigin href="/studio/live/assets/catalog-DI0H_lMp.js">
+  <link rel="stylesheet" crossorigin href="/studio/live/assets/index-Dx4_0cLI.css">
 </head>
 <body>
   <header dir="ltr">
-    <div class="wordmark"><img src="./assets/mark-CKkk7b1b.svg" alt=""><img src="./assets/exoris-Cps83p3r.svg" alt="EXORIS"><b>STUDIO</b></div>
+    <div class="wordmark"><img src="/studio/live/assets/mark-CKkk7b1b.svg" alt=""><img src="/studio/live/assets/exoris-Cps83p3r.svg" alt="EXORIS"><b>STUDIO<small id="studio-version"></small></b></div>
     <div role="tablist" dir="rtl" aria-label="الاستوديو">
       <button id="motion" role="tab" aria-controls="motion-panel" aria-selected="true">
         <svg viewBox="0 0 24 24"><circle cx="16" cy="4" r="2"/><path d="m5 11 3-4 5 1 4 5h4M13 8l-3 6 5 2 2 6M10 14l-3 4-5 1"/></svg>
@@ -19,14 +20,19 @@
       </button>
       <button id="character" role="tab" aria-controls="character-panel" aria-selected="false" tabindex="-1">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.6"/><path d="M3.5 21c0-4 3.1-6 8.5-6s8.5 2 8.5 6Z"/></svg>
-        <span>الشخصية</span>
+        <span>الشخصيات</span>
       </button>
       <button id="armor" role="tab" aria-controls="armor-panel" aria-selected="false" tabindex="-1">
         <svg viewBox="0 0 24 24"><path d="m2 5 5-2 2 3h6l2-3 5 2-2 8-3 7-5 2-5-2-3-7Z"/><circle cx="12" cy="12" r="3.5"/><path d="m3 10 5.5 2m7 0L21 10"/></svg>
-        <span>الدرع</span>
+        <span>الدروع</span>
       </button>
     </div>
     <div class="tools">
+      <select id="entity" hidden></select>
+      <button id="notes" aria-controls="notebook" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M12 4H4v16h16v-8M8 16l1-4L19 2l3 3-10 10-4 1Zm8-11 3 3"/></svg>
+        <span>ملاحظات</span>
+      </button>
       <button id="language">English</button>
       <button id="fullscreen" aria-label="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
     </div>
@@ -34,5 +40,13 @@
   <section role="tabpanel" aria-labelledby="motion" id="motion-panel" hidden></section>
   <section role="tabpanel" aria-labelledby="character" id="character-panel" hidden></section>
   <section role="tabpanel" aria-labelledby="armor" id="armor-panel" hidden></section>
+  <aside id="notebook" hidden aria-labelledby="note-title">
+    <div><strong id="note-title"></strong><button id="close-notes">×</button></div>
+    <label id="note-target" for="note-text"></label>
+    <select id="note-edition" hidden></select>
+    <textarea id="note-text" dir="auto" rows="6"></textarea>
+    <div><small id="note-state" role="status"></small><button id="copy-note"></button></div>
+    <small id="note-local"></small>
+  </aside>
 </body>
 </html>
