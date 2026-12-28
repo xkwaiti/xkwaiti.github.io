@@ -3,6 +3,7 @@
 <script>
 const studio=new URL('../../studio/',location.href)
 studio.search=location.search
+studio.searchParams.set('version','0.5.1')
 studio.searchParams.set('tab','character')
 studio.hash=location.hash
 location.replace(studio)
