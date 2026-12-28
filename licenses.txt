@@ -6,6 +6,8 @@ EXORIS | HM08, Eyelashes01 and brown eyes by MakeHuman contributors (Data Collec
 
 EXO-01 WARRIOR | Surface derivatives of Metal034, Metal064, Metal046A, Metal050A, Rubber004 and Ground037 from ambientCG, Metal Base Scratched 001 from 3DTextures.me and Metal0082 from TextureCan (CC0). Kenney Particle Pack CC0. EXORA flow adapted from the Three.js lava example under the Three.js MIT license below. Suit and production design by EXORIS.
 
+WARRIOR motion | Adobe Mixamo Male Brutal Walk, Rifle Run (Down and Aimed), Running Dive Roll and Rifle Turns retargeted for EXORIS, embedded in the game only. No standalone animation redistribution. Quaternius Universal Animation Library and KayKit animation data (CC0), adapted for WARRIOR.
+
 three 0.188.0
 The MIT License
 
