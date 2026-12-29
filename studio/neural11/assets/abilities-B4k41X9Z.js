@@ -1,0 +1,1 @@
+var e={missile:{energy:28,duration:2.7},field:{energy:34,duration:5},dash:{energy:16,duration:1.05}};export{e as t};
