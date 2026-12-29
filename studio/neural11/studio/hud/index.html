@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>EXORIS · EXORA Neural HUD</title>
+  <script type="module" crossorigin src="/studio/neural11/assets/index-Cmiho01q.js"></script>
+  <link rel="modulepreload" crossorigin href="/studio/neural11/assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="/studio/neural11/assets/comparison-GBoQ5w0t.js">
+  <link rel="modulepreload" crossorigin href="/studio/neural11/assets/catalog-D9k90QdL.js">
+  <link rel="modulepreload" crossorigin href="/studio/neural11/assets/catalog-C2YJXznb.js">
+  <link rel="modulepreload" crossorigin href="/studio/neural11/assets/inspection-BEf6-VpI.js">
+  <link rel="modulepreload" crossorigin href="/studio/neural11/assets/playback-CaUAoD3k.js">
+  <link rel="stylesheet" crossorigin href="/studio/neural11/assets/index-8FjCbUny.css">
+</head>
+<body>
+  <header>
+    <strong dir="ltr">10 <b>EXORA Neural HUD</b></strong>
+    <nav id="modes"></nav>
+    <button id="language">English</button>
+  </header>
+  <main>
+    <div id="source"></div>
+    <div id="views" dir="ltr"></div>
+    <video id="film" controls playsinline preload="metadata" hidden></video>
+    <div id="loading" role="status">EXORIS ···</div>
+  </main>
+  <aside>
+    <label><span id="scenario-label"></span><select id="scenario"></select></label>
+    <label><span id="focus-label"></span><select id="focus"></select></label>
+    <label><span id="scale-label"></span><input id="scale" type="range" min="80" max="120" step="5" value="100"></label>
+    <label><span id="opacity-label"></span><input id="opacity" type="range" min="50" max="100" step="5" value="100"></label>
+    <div id="transport">
+      <button id="pause">Ⅱ</button>
+      <button id="reset">↺</button>
+    </div>
+  </aside>
+</body>
+</html>
