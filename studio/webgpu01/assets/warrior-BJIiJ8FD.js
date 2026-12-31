@@ -1,0 +1,1 @@
+export{t as Warrior}from"./warrior-BOXVoils.js";

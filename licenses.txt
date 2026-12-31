@@ -10,6 +10,66 @@ WARRIOR motion | Adobe Mixamo Male Brutal Walk, Rifle Run (Down and Aimed), Runn
 
 Freedom Valley | ambientCG Ground037, Ground083, Asphalt012, Wood049, Concrete015, Metal064, MetalPlates006, Rock063. Rock 044 and Metal Base Scratched 001 by 3D Textures. Poly Haven grass_medium_01, flower_stinkkruid, flower_heliophila, shrub_01, moon_rock_02. Environment maps and mesh derivatives CC0 sources.
 
+Enemy motion | Quaternius Universal Animation Library and Ultimate Animated Animal Pack (Wolf), CC0. Fabric084 from ambientCG, CC0. Motion capture from Carnegie Mellon University Graphics Lab, funded by NSF EIA-0196217, BVH conversion by Bruce Hahne. Adapted movement only. EXORIS designs and faction emblems remain proprietary.
+
+ENEMY-01.3 • credits for adapted components
+
+BEHEMOTH-W2
+Realistic Grizzly Bear - Game Ready Asset by 3Dima (@Hdjusj). Static source, reshaped, retextured, rigged and adapted with EXORIS mutation details.
+https://sketchfab.com/3d-models/realistic-grizzly-bear-game-ready-asset-4657008bf6004ede9ff8e1f66e0df91f
+Original and adapted portions under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+RAPTOR-W3
+Harpy Eagle by Gabriel Farias. Cropped and refitted head, beak, neck and original PBR surface islands, adapted UVs and rig.
+https://www.fab.com/listings/9f99d816-5913-4f37-b48a-dc05b79d8f0d
+3 Great Feathers Pack by Incg5764. Eagle feather mesh, UV and cutout, reoriented, repeated and bound into flight feathers and tail.
+https://www.fab.com/listings/0846e13e-0fb2-4214-98c3-8d0ca1befb82
+Both works and their adapted portions under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Separate animal movement data in enemies/fauna.motion.json
+Bear and hawk from 0 A.D., copyright 2009 Wildfire Games, https://wildfiregames.com/
+Wolf animation by tomek (CC0). Adapted curves sampled and transferred into normalized motion traces.
+Each source and change is listed in the data file. This file is available under CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/0ad/0ad/blob/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/LICENSE.txt
+EXORIS restrictions do not apply to these licensed works.
+
+Additional CMU 09_01 and 02_03 movement data. The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217. BVH adaptation by Bruce Hahne.
+Quaternius UAL2 via IAFahim, KinemIQ, MakeHuman Community and ambientCG (CC0).
+Mindfront Aksel, additional MakeHuman contributions by Toigo, Jartur69, Namuhekam (CC0).
+Poly Haven modular industrial pipes by Jorge Camacho, rusty metal by Amal Kumar, Denim Fabric 06 by Greg Zaal and Rico Cilliers, leather by Rob Tuytel (CC0).
+Additional fabric, machined, ceramic, rubber and industrial surface data adapted from ambientCG and Poly Haven (CC0).
+https://ambientcg.com/ and https://polyhaven.com/
+Wildlife adaptations include new surface masks, fur, eye, claw and feather adjustments.
+Animal fur based on public-domain photography from Denali and Yellowstone National Parks.
+
+Mechanical components derived from Agility Robotics Cassie (MIT)
+https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/agility_cassie
+Copyright (c) 2022 Agility Robotics
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+
+
 three 0.188.0
 The MIT License
 

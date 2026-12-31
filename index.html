@@ -8,8 +8,8 @@
   <link rel="manifest" href="./game.webmanifest">
   <meta name="theme-color" content="#10191f">
   <meta name="robots" content="noindex">
-  <script type="module" crossorigin src="./assets/index-75537ee4769f066c.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C-hBKXQv.css">
+  <script type="module" crossorigin src="./assets/index-46be452f25b827dd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CrrKhomC.css">
 </head>
 <body>
 <canvas id="game"></canvas>
@@ -25,6 +25,7 @@
       <nav>
         <button id="play" class="primary"><span data-icon="play"></span><span id="playLabel"></span><span class="chev" data-icon="arrow"></span></button>
         <button id="lab"><span data-icon="lab"></span><span data-t="laboratory"></span></button>
+        <button id="director" hidden><span data-icon="pin"></span><span data-t="director"></span></button>
         <button id="labOptions" hidden><span data-icon="lab"></span><span data-t="labOptions"></span></button>
         <button id="inspect"><span data-icon="check"></span><span data-t="inspect"></span></button>
         <button id="settings"><span data-icon="gear"></span><span data-t="settings"></span></button>
@@ -33,8 +34,20 @@
         <button id="quit"><span data-icon="exit"></span><span data-t="title"></span></button>
       </nav>
     </section>
+    <section class="panel" id="formation" hidden>
+      <div class="lineup"><h1 data-t="director"></h1><b id="totalUnits"></b></div>
+      <div class="setup"><button id="single"></button><button id="battle"></button><button id="roster"></button><button id="addSquad"></button></div>
+      <div id="squads"></div>
+      <div class="setup">
+        <label><span id="battleLabel"></span><select id="battleLevel"></select></label>
+        <label><span id="observeText"></span><input type="checkbox" id="observer" checked></label>
+      </div>
+      <p id="directorStatus" role="status"></p>
+      <div class="lineup bottom"><button class="back" data-t="back"></button><button id="amend" hidden></button><button id="repeat"></button><button class="primary" id="deploy"></button></div>
+    </section>
     <section class="panel" id="labSettings" hidden>
       <h1 data-t="labOptions"></h1>
+      <label><span data-t="infinite"></span><input type="checkbox" id="infinite"></label>
       <label><span data-t="unlimited"></span><input type="checkbox" id="unlimited"></label>
       <label><span data-t="numbers"></span><input type="checkbox" id="numbers"></label>
       <label><span data-t="autoGroup"></span><input type="checkbox" id="autoGroup"></label>
@@ -63,7 +76,9 @@
         <label><span data-t="hudMotion"></span><input type="checkbox" id="hudMotion"></label>
         <label><span data-t="hudHide"></span><input type="checkbox" id="hudHide"></label>
       </details>
+      <label><span data-t="difficulty"></span><select id="difficulty"></select></label>
       <label><span data-t="quality"></span><select id="quality"><option value="0" data-t="low"></option><option value="1" data-t="high"></option><option value="2" data-t="ultra"></option></select></label>
+      <label><span data-t="frameRate"></span><select id="frameRate"><option value="30" data-t="fps30"></option><option value="60" data-t="fps60" selected></option></select></label>
       <label><span data-t="look"></span><input id="sensitivity" type="range" min=".2" max="2.5" step=".05"><output id="sensVal"></output></label>
       <label><span data-t="volume"></span><input id="volume" type="range" min="0" max="1" step=".01"><output id="volVal"></output></label>
       <label><span data-t="weapons"></span><input id="weapons" type="range" min="0" max="1" step=".01"><output id="weaponsVal"></output></label>

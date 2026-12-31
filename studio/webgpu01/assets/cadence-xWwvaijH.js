@@ -1,0 +1,1 @@
+var e=class{rate;next=0;last=0;reset(){this.rate=void 0}due(e,t){let n=t===30?30:60,r=1e3/n;if(n!==this.rate||e<this.last)return this.rate=n,this.last=e,this.next=e+r,!0;let i=e-this.next;return i<-(this.last-(this.next-r)>1?0:1)||e-this.last<r*.5-.16?!1:(this.last=e,this.next=(i>=r||i>=0&&i<.15?e:this.next)+r,!0)}};export{e as t};
